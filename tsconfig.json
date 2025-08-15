@@ -1,3 +1,44 @@
 {
-  "extends": "@react-native/typescript-config"
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "types": ["react-native", "jest"],
+    "lib": ["es2019"],
+    "allowJs": false,
+    "jsx": "react-jsx",
+    "noEmit": true,
+    "isolatedModules": true,
+    "strict": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": "./",
+    "paths": {
+      "@/*": ["src/*"]
+    }
+  },
+  "files": [
+    "./App.tsx",
+    "./src/screens/HomeScreen.tsx",
+    "./src/screens/LoginScreen.tsx",
+    "./src/screens/RegisterScreen.tsx",
+    "./__tests__/App.test.tsx"
+  ],
+  "include": [
+    "App.tsx",
+    "src/**/*",
+    "__tests__/**/*",
+    "index.ts",
+    "index.tsx",
+    "declarations.d.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "babel.config.js",
+    "metro.config.js",
+    "jest.config.js"
+  ]
 }
